@@ -1,0 +1,66 @@
+[Fri Sep 05 16:04:42.170348 2025] [fastcgi:error] [pid 12252] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:04:42.170380 2025] [fastcgi:error] [pid 12252] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:04:42.203651 2025] [ssl:warn] [pid 12253] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Fri Sep 05 16:04:42.221996 2025] [fastcgi:error] [pid 12253] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:04:42.222064 2025] [fastcgi:error] [pid 12253] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:04:42.223597 2025] [:notice] [pid 12255] FastCGI: process manager initialized (pid 12255)
+[Fri Sep 05 16:04:42.227278 2025] [mpm_prefork:notice] [pid 12253] AH00163: Apache/2.4.62 (FreeBSD) OpenSSL/3.0.14 PHP/8.2.22 mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Fri Sep 05 16:04:42.227337 2025] [core:notice] [pid 12253] AH00094: Command line: 'httpd -d httpd/conf/ -f httpd.conf'
+[Fri Sep 05 16:04:58.641961 2025] [mpm_prefork:notice] [pid 12253] AH00169: caught SIGTERM, shutting down
+[Fri Sep 05 16:05:45.752995 2025] [fastcgi:error] [pid 12908] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:05:45.753033 2025] [fastcgi:error] [pid 12908] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:05:45.787032 2025] [ssl:warn] [pid 12909] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Fri Sep 05 16:05:45.805622 2025] [fastcgi:error] [pid 12909] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:05:45.805691 2025] [fastcgi:error] [pid 12909] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:05:45.807259 2025] [:notice] [pid 12911] FastCGI: process manager initialized (pid 12911)
+[Fri Sep 05 16:05:45.811046 2025] [mpm_prefork:notice] [pid 12909] AH00163: Apache/2.4.62 (FreeBSD) OpenSSL/3.0.14 PHP/8.2.22 mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Fri Sep 05 16:05:45.811102 2025] [core:notice] [pid 12909] AH00094: Command line: 'httpd -d httpd/conf/ -f httpd.conf'
+[Fri Sep 05 16:06:36.760614 2025] [mpm_prefork:notice] [pid 12909] AH00169: caught SIGTERM, shutting down
+[Fri Sep 05 16:06:37.914368 2025] [fastcgi:error] [pid 13209] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:06:37.914397 2025] [fastcgi:error] [pid 13209] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:06:37.948839 2025] [ssl:warn] [pid 13210] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Fri Sep 05 16:06:37.967453 2025] [fastcgi:error] [pid 13210] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:06:37.967532 2025] [fastcgi:error] [pid 13210] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:06:37.969113 2025] [:notice] [pid 13212] FastCGI: process manager initialized (pid 13212)
+[Fri Sep 05 16:06:37.972825 2025] [mpm_prefork:notice] [pid 13210] AH00163: Apache/2.4.62 (FreeBSD) OpenSSL/3.0.14 PHP/8.2.22 mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Fri Sep 05 16:06:37.972873 2025] [core:notice] [pid 13210] AH00094: Command line: 'httpd -d httpd/conf/ -f httpd.conf'
+[Fri Sep 05 16:11:23.918570 2025] [mpm_prefork:notice] [pid 13210] AH00169: caught SIGTERM, shutting down
+[Fri Sep 05 16:11:28.233087 2025] [fastcgi:error] [pid 15393] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:11:28.233121 2025] [fastcgi:error] [pid 15393] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:11:28.267741 2025] [ssl:warn] [pid 15395] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Fri Sep 05 16:11:28.286015 2025] [fastcgi:error] [pid 15395] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:11:28.286070 2025] [fastcgi:error] [pid 15395] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:11:28.287595 2025] [:notice] [pid 15397] FastCGI: process manager initialized (pid 15397)
+[Fri Sep 05 16:11:28.318643 2025] [mpm_prefork:notice] [pid 15395] AH00163: Apache/2.4.62 (FreeBSD) OpenSSL/3.0.14 PHP/8.2.22 mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Fri Sep 05 16:11:28.318696 2025] [core:notice] [pid 15395] AH00094: Command line: 'httpd -d httpd/conf/ -f httpd.conf'
+[Fri Sep 05 16:13:00.243588 2025] [mpm_prefork:notice] [pid 15395] AH00169: caught SIGTERM, shutting down
+[Fri Sep 05 16:13:03.432158 2025] [fastcgi:error] [pid 15907] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:13:03.432198 2025] [fastcgi:error] [pid 15907] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:13:03.474560 2025] [ssl:warn] [pid 15908] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Fri Sep 05 16:13:03.492210 2025] [fastcgi:error] [pid 15908] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Fri Sep 05 16:13:03.492266 2025] [fastcgi:error] [pid 15908] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Fri Sep 05 16:13:03.493714 2025] [:notice] [pid 15910] FastCGI: process manager initialized (pid 15910)
+[Fri Sep 05 16:13:03.497404 2025] [mpm_prefork:notice] [pid 15908] AH00163: Apache/2.4.62 (FreeBSD) OpenSSL/3.0.14 PHP/8.2.22 mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Fri Sep 05 16:13:03.497456 2025] [core:notice] [pid 15908] AH00094: Command line: 'httpd -d httpd/conf/ -f httpd.conf'
+[Fri Sep 05 16:39:58.295764 2025] [authz_core:error] [pid 15914] [client 192.168.86.23:45416] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 16:39:59.293198 2025] [authz_core:error] [pid 15914] [client 192.168.86.23:45416] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 16:39:59.511498 2025] [authz_core:error] [pid 15914] [client 192.168.86.23:45416] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 16:39:59.756068 2025] [authz_core:error] [pid 15914] [client 192.168.86.23:45416] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 16:39:59.948959 2025] [authz_core:error] [pid 15914] [client 192.168.86.23:45416] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 16:40:00.132939 2025] [authz_core:error] [pid 15914] [client 192.168.86.23:45416] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 16:40:00.343135 2025] [authz_core:error] [pid 15914] [client 192.168.86.23:45416] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 16:40:00.525336 2025] [authz_core:error] [pid 15914] [client 192.168.86.23:45416] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 17:18:36.770297 2025] [authz_core:error] [pid 26416] [client 192.168.86.23:44328] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 17:18:43.770454 2025] [authz_core:error] [pid 15913] [client 192.168.86.23:32794] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 17:21:02.051985 2025] [authz_core:error] [pid 15911] [client 192.168.86.23:45528] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 17:25:30.393420 2025] [authz_core:error] [pid 40789] [client 192.168.86.23:42440] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Fri Sep 05 17:30:05.747852 2025] [authz_core:error] [pid 15911] [client 192.168.86.23:60298] AH01630: client denied by server configuration: /home/studs/s466501/httpd/root/fcgi-bin, referer: http://helios.cs.ifmo.ru:46650/
+[Sat Sep 06 05:00:00.256331 2025] [mpm_prefork:notice] [pid 15908] AH00169: caught SIGTERM, shutting down
+[Thu Sep 11 18:16:53.022325 2025] [fastcgi:error] [pid 13313] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Thu Sep 11 18:16:53.027860 2025] [fastcgi:error] [pid 13313] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Thu Sep 11 18:16:53.064509 2025] [ssl:warn] [pid 13314] AH01873: Init: Session Cache is not configured [hint: SSLSessionCache]
+[Thu Sep 11 18:16:53.081018 2025] [fastcgi:error] [pid 13314] (13)Permission denied: FastCGI: doesn't exist and can't be created: Permission denied
+[Thu Sep 11 18:16:53.081062 2025] [fastcgi:error] [pid 13314] (2)No such file or directory: FastCGI: can't create dynamic directory "/var/run/fastcgi/dynamic": doesn't exist and can't be created: No such file or directory
+[Thu Sep 11 18:16:53.082005 2025] [:notice] [pid 13316] FastCGI: process manager initialized (pid 13316)
+[Thu Sep 11 18:16:53.084452 2025] [mpm_prefork:notice] [pid 13314] AH00163: Apache/2.4.62 (FreeBSD) OpenSSL/3.0.16 PHP/8.2.22 mod_fastcgi/mod_fastcgi-SNAP-0910052141 configured -- resuming normal operations
+[Thu Sep 11 18:16:53.084499 2025] [core:notice] [pid 13314] AH00094: Command line: 'httpd -d httpd/conf/ -f httpd.conf'

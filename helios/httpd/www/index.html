@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма ввода данных</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <table>
+            <tr>
+                <td>Name: Lesnikov Vladimir Alekseevich</td>
+            </tr>
+            <tr>
+                <td>Group: P3214</td>
+            </tr>
+            <tr>
+                <td>Variant: 466501</td>
+            </tr>
+        </table>
+    </header>
+
+    <main>
+        <div id="notifications"></div>
+
+        <form id="main_form">
+            <table>
+                <tr>
+                    <td id="server_time" colspan="2"></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <img src="areas.svg" alt="Прямоугольный треугольник">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="select_x">X:</label>
+                    </td>
+                    <td>
+                        <select id="select_x" name="x">
+                            <option value="-4">-4</option>
+                            <option value="-3">-3</option>
+                            <option value="-2">-2</option>
+                            <option value="-1">-1</option>
+                            <option value="0" selected>0</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="input_y">Y:</label>
+                    </td>
+                    <td>
+                        <input type="text" id="input_y" name="y" placeholder="Input number {-3 ... 5}">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="input_r">R:</label>
+                    </td>
+                    <td>
+                        <input type="text" id="input_r" name="r" placeholder="Input number {2 ... 5}">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <button type="submit" id="submit-btn">Submit</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <table id="result">
+            <thead>
+                <tr>
+                    <th>Status</th>
+                    <th>Execution Time (ns)</th>
+                    <th>Server Time</th>
+                </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+        </table>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
